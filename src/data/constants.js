@@ -9,7 +9,7 @@ export const Bio = {
     "I am a motivated and versatile individual, always eager to take on new challenges. With a passion for learning I am dedicated to delivering high-quality results. With a positive attitude and a growth mindset, I am ready to make a meaningful contribution and achieve great things.",
   github: "https://github.com/Shravantiwari79",
   resume:
-    "https://drive.google.com/file/d/1UoEYqaRy1ShAy0bPXLUA1_FsMgCAde55/view?usp=drivesdk",
+    "https://drive.google.com/file/d/14egD9gkQcwYIfbRuEg4ACiYdcAbwdMHB/view?usp=drivesdk",
   linkedin: "https://www.linkedin.com/in/shravan-tiwari-9415b7273/",
   twitter: "https://x.com/shravan84633384",
   insta: "https://www.instagram.com/tech_boy_shravan/",
@@ -88,10 +88,10 @@ export const skills = [
       //   image: "https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg",
       // },
       // {
-      //   name: "Python",
-      //   image:
-      //     "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
-      // },
+        name: "Python",
+        image:
+          "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+      },
       // {
       //   name: "Flask",
       //   image:
@@ -197,38 +197,38 @@ export const skills = [
   //   ],
   // },
   // {
-  //   title: "Machine Learning",
-  //   skills: [
-  //     {
-  //       name: "Python",
-  //       image:
-  //         "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
-  //     },
-  //     {
-  //       name: "Tenserflow",
-  //       image:
-  //         "https://static-00.iconduck.com/assets.00/tensorflow-icon-1911x2048-1m2s54vn.png",
-  //     },
-  //     // {
-  //     //   name: "Keras",
-  //     //   image:
-  //     //     "https://miro.medium.com/v2/resize:fit:600/1*DKu_54iqz6C-p6ndo7rO3g.png",
-  //     // },
-  //     {
-  //       name: "Jupyter",
-  //       image:
-  //         "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Jupyter_logo.svg/1767px-Jupyter_logo.svg.png",
-  //     },
+    title: "Machine Learning",
+    skills: [
+      {
+        name: "Python",
+        image:
+          "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+      },
+      {
+        name: "Tenserflow",
+        image:
+          "https://static-00.iconduck.com/assets.00/tensorflow-icon-1911x2048-1m2s54vn.png",
+      },
+      {
+        name: "Keras",
+        image:
+          "https://miro.medium.com/v2/resize:fit:600/1*DKu_54iqz6C-p6ndo7rO3g.png",
+      },
+      {
+        name: "Jupyter",
+        image:
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Jupyter_logo.svg/1767px-Jupyter_logo.svg.png",
+      },
   //     // {
   //     //   name: "Google Colab",
   //     //   image:
   //     //     "https://assets.stickpng.com/images/63c2e4c9c4baad4ce22bf9ef.png",
   //     // },
-  //     {
-  //       name: "Sk Learn Kit",
-  //       image:
-  //         "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/2560px-Scikit_learn_logo_small.svg.png",
-  //     },
+      {
+        name: "Sk Learn Kit",
+        image:
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/2560px-Scikit_learn_logo_small.svg.png",
+      },
   //   ],
   // },
   {
